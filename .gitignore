@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment (contains secrets)
+.env
+
+# Input data files (user-specific)
+input/*.txt
+!input/*_example.txt
+
+# Output / temp artifacts
+output/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

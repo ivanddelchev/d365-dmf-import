@@ -1,0 +1,37 @@
+{
+  "name": "d365-dmf-import",
+  "version": "1.0.0",
+  "description": "Automated bulk import of data files into D365 Finance & Operations via the DMF Package REST API",
+  "main": "dmf-import.mjs",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "d365",
+    "dynamics-365",
+    "finance-operations",
+    "dmf",
+    "data-management-framework",
+    "import",
+    "odata",
+    "excel",
+    "automation"
+  ],
+  "scripts": {
+    "import": "node dmf-import.mjs",
+    "import:dry-run": "node dmf-import.mjs --dry-run",
+    "import:file": "node dmf-import.mjs --file",
+    "chunked-import": "node dmf-chunked-import.mjs",
+    "setup-projects": "node dmf-setup-projects.mjs",
+    "setup-projects:dry-run": "node dmf-setup-projects.mjs --dry-run",
+    "test-auth": "node test-auth.mjs",
+    "report": "node dmf-import.mjs --report-only"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "p-limit": "^6.2.0",
+    "xlsx": "^0.18.5"
+  }
+}
